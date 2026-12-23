@@ -1,6 +1,6 @@
 # MetBrains DATAX Capstone — Retail Sales & Profit Analysis
 
-![Certificate](MetBrains_Training_.pdf)
+📄 [Completion certificate (PDF)](MetBrains%20Training%20.pdf)
 
 > **MetBrains DATAX — Data Analytics Training & Applied Experience**  
 > Completed by **Souvik Mitra** | Certified by Data Analytics Professor Anjali
@@ -18,11 +18,10 @@ The dataset spans transactions across 6 product categories, 5 countries, multipl
 ## Repository Structure
 
 ```
-├── MetBrains_Capstone_Fixed.ipynb          # Main analysis notebook (cleaned & fixed)
+├── MetBrains_Capstone_python.ipynb         # Main analysis notebook
 ├── Capstone_Metbrains_dataset.csv          # Original raw dataset
 ├── Capstone_Metbrains_dataset_corrected.csv  # Cleaned dataset (output of notebook)
-├── Tableau_Metbrains_dataset_analysis.twb  # Tableau dashboard workbook
-├── MetBrains_Training_.pdf                 # Completion certificate
+├── MetBrains Training .pdf                 # Completion certificate
 └── README.md
 ```
 
@@ -95,7 +94,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
 3. Launch the notebook
 ```bash
-jupyter notebook MetBrains_Capstone_Fixed.ipynb
+jupyter notebook MetBrains_Capstone_python.ipynb
 ```
 
 > **Note:** Place `Capstone_Metbrains_dataset.csv` in the same directory before running. The notebook will generate the corrected CSV automatically.
@@ -104,7 +103,7 @@ jupyter notebook MetBrains_Capstone_Fixed.ipynb
 
 ## Tableau Dashboard
 
-Open `Tableau_Metbrains_dataset_analysis.twb` in Tableau Desktop (or Tableau Public) for the interactive dashboard version of the analysis.
+An interactive Tableau dashboard was built from the cleaned dataset (`Capstone_Metbrains_dataset_corrected.csv`). The workbook file is not included in this repository.
 
 ---
 
